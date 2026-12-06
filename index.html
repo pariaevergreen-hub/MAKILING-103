@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+header, footer {
+      background: #ab4d4d;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: brown;
+}
+
+li {
+  float: left;
+}
+
+li a, .dropbtn {
+  display: inline-block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover, .dropdown:hover .dropbtn {
+  background-color: red;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: brown;
+  min-width: 160px;
+}
+
+.dropdown-content a {
+  color: white;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.dropdown-content a:hover {background-color: brown;}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+
+.container {
+  display: flex;
+}
+
+nav.sidebar {
+    width: 150px;
+    background: #ab4d4d;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+nav.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+nav.sidebar li {
+    margin-bottom: 12px;
+}
+nav.sidebar a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+main#content {
+      flex: 1;
+      padding: 20px;
+      background:#ffffff;
+      overflow-y: auto;
+     }
+
+</style>
+</head>
+
+<body>
+<header>
+<img src="lol.jpg">
+
+<h3>SDIHS</h3>
+<h4> Santo Domingo Integrated High School</h4>
+
+<p>Batang Santo Likas na Mabait, Matalino at Aktibo</p>
+</header>
+
+ <ul>
+  <li><a onclick="loadPage('home')">Home</a></li>
+<li class="dropdown">
+  </li>
+    <li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn">Guide</a>
+    <div class="dropdown-content">
+      <a href="https://pariaevergreen-hub.github.io/MAKILING-1033/">Guide/content/information</a>
+    </div>
+  </li>
+<li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn">Activities</a>
+    <div class="dropdown-content">
+      <a onclick="loadPage('activity')">Activity In Industrial Arts</a>
+    </div>
+ </li>
+<li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn">Assessment</a>
+    <div class="dropdown-content">
+      <a onclick="loadPage('assessment')">Assessment In Industrial Arts</a>
+    </div>
+ </li>
+<li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn">Enrichment Activities</a>
+    <div class="dropdown-content">
+      <a onclick="loadPage('enrichment')">Enrichment Activity</a>
+    </div>
+ </li>
+<li class="dropdown">
+    <a href="javascript:void(0)" class="dropbtn">About</a>
+    <div class="dropdown-content">
+      <a onclick="loadPage('about')">We Are!</a>
+    </div>
+</li>
+</ul>
+
+<div class="container">
+  <nav class="sidebar">
+<ul>
+    <li><a onclick="loadContent('Performance Standard')">Performance Standard</a></li>
+    <li><a onclick="loadContent('Content Standard')">Content Standard</a></li>
+    <li><a onclick="loadContent('Learning competency')">Learning Competency</a></li>
+    <li><a onclick="loadContent('References')">References</a></li>
+</ul>
+  </nav>
+ <main id="content">
+    <h2>Grade 8 TLE Industrial Arts</h2>
+    <h3>Third Term</h3>
+    <p>Batang Santo Likas na mabait, matalino, at aktibo!</p>
+  </main>
+</div>
+
+<footer>
+<p>Paris Escanilla</p> <p>Lovely Masgong</p> <p>Concepcion CJ</p>
+</footer>  
+
+<script>
+function showGoodbye() {
+  const content = document.getElementById('About');
+  content.innerHTML = `<h2 class="goodbye-text"><marquee direction="right">Goodbye!</marquee></h2>`
+}
+
+function loadPage(page){
+  const content = document.getElementById('content');
+  if(page === "home"){
+    content.innerHTML = `<h2>Grade 8 TLE‑Industrial Arts</h2>
+    <h3>Third Term</h3>
+    <p>Batang Santo Likas na mabait, matalino, at aktibo!</p>`;
+  }
+  else if(page === "activity"){
+    content.innerHTML = `<h2>ACTIVITY IN INDUSTRIAL ARTS</h2>
+    <h3>Topic: Simple Troubleshooting in Industrial Arts Services</h3>
+    <p>Direction: Read each question carefully. Choose the letter of the correct answer from the choices below. Write your answer on a separate sheet of paper.</p>
+    <p><b>TROUBLESHOOTING IN INDUSTRIAL ARTS SERVICES</b></p>
+    <p><b>MULTIPLE CHOICES</b></p>
+    <p>1. What is the very first step you must do before starting any troubleshooting work?<br>A. Immediately replace the broken part<br>B. Turn off and lock out the power or engine source<br>C. Start tightening all screws<br>D. Clean the working area after repair</p>
+    <p>2. You found out that a light fixture is not working after you have confirmed there is a loose wire connection. What kind of troubleshooting task will you perform?<br>A. Secure and insulate the loose connection properly<br>B. Throw away the whole fixture right away<br>C. Paint the wall near the fixture<br>D. Change the flooring of the room</p>
+    <p>3. Which of the following is the correct order of the troubleshooting process?<br>A. Test: Repair: Diagnose: Document<br>B. Diagnose: Plan Repair: Perform Repair: Test: Document<br>C. Repair first then find the problem<br>D. Document only after you get paid</p>
+    <p>4. While troubleshooting a small engine that will not start, you already checked the fuel supply and spark plug. What should you do next?<br>A. Reassemble the parts and test run the engine safely<br>B. Break other parts of the engine<br>C. Leave the engine disassembled overnight<br>D. Sell the engine for scrap</p>
+    <p>5. Why do we need to test the repaired system after finishing troubleshooting?<br>A. To confirm that the fault is truly fixed and no new problems have appeared<br>B. Just to waste time<br>C. To make the work area messy again<br>D. To skip writing the repair report</p>`;
+  }
+  else if(page === "assessment"){
+    content.innerHTML = `<h2>ASSESSMENT IN INDUSTRIAL ARTS</h2>
+    <h3>Topic: Simple Troubleshooting in Industrial Arts Services</h3>
+    <h3>MULTIPLE CHOICE</h3>
+    <p><strong>Direction:</strong> Read each item carefully. Choose the letter of the best answer. Write your answer on your answer sheet.</p>
+
+    <p>1. Construction services include building residential <p>1. What is the very first safety step before starting any troubleshooting activity?<br>
+A. Buy new spare parts immediately<br>
+    B. Shut down and isolate the power, water or engine supply<br>
+    C. Disassemble all components at once<br>
+    D. Clean the workplace after repair</p>
+
+    <p>2. What is the main goal of troubleshooting?<br>
+    A. To replace every single part of the equipment<br>
+    B. To locate the root cause of the malfunction and fix it safely<br>
+    C. To make the equipment look new<br>
+    D. To finish the task as fast as possible even without testing</p>
+
+    <p>3. Which sequence shows the correct flow of troubleshooting?<br>
+    A. Diagnose: Plan repair: Perform repair: Functional testing: Documentation<br>
+    B. Repair first m: Diagnose: Test: Record<br>
+    C. Test: Diagnose: Document: Repair<br>
+    D. Plan: Document: Repair: Diagnose</p>
+
+    <p>4. Which PPE is the most essential when working on electrical circuits?<br>
+    A. Insulated rubber gloves and safety goggles<br>
+    B. Rubber slippers and cap only<br>
+    C. No personal protective equipment<br>
+    D. Jacket and face towel</p>
+
+    <p>5. After completing the repair, why is functional testing required?<br>
+    A. To confirm that the problem is resolved and no new faults occurred<br>
+    B. To consume extra time in the laboratory<br>
+    C. To skip writing the repair report<br>
+    D. To show off your finished work</p>`;
+  }
+  else if(page === "enrichment"){
+    content.innerHTML = `<h2>ENRICHMENT ACTIVITY IN INDUSTRIAL ARTS</h2>
+    <h1>ENRICHMENT ACTIVITY IN INDUSTRIAL ARTS</h1>
+    <h3>Topic: Simple Troubleshooting in Industrial Arts Services</h3>
+        <strong>Word Bank:</strong> Functional Testing, Occupational Health and Safety, Service Manual, Root Cause, Lock out Tag out, Insulated PPE, Repair Documentation, Work Area Cleanup, Diagnostic Findings, Qualified Technician
+    <p>1. ________________________ is the safety procedure where we turn off and secure the power source before starting any repair work.</p>
+    <p>2. The main goal of troubleshooting is to identify the ________________________ of the problem instead of just replacing parts randomly.</p>
+    <p>3. Always refer to the official ________________________ to get the correct specifications and proper repair steps for the equipment.</p>
+    <p>4. Wearing ________________________ such as insulated gloves and safety goggles protects you from injuries while repairing electrical systems.</p>
+    <p>5. After finishing the repair, you must carry out ________________________ to confirm that the equipment works properly again.</p>
+    <p>6. Writing down all the problems found, parts replaced, and work completed is called ________________________.</p>
+    <p>7. If the fault is too dangerous and beyond your skill level, you should call a ________________________ to handle the repair.</p>
+    <p>8. Following ________________________ rules keeps you and other people safe inside the workplace at all times.</p>
+    <p>9. Your repair plan must always be based on your final ________________________ gathered during the diagnostic stage.</p>
+    <p>10. After you have finished testing the repaired unit, perform proper ________________________ by returning the tools and cleaning your working station.</p>`;
+  }
+  else if(page === "about"){
+    content.innerHTML = `<h2>WE ARE!</h2>
+    <h3>10 MAKILING</h3>
+    <p>Paris Escanilla</p>
+    <p>Lovely Masgong</p>
+    <p>Concepcion CJ</p>`;
+  }
+}
+
+  function loadContent(section) {
+    const content = document.getElementById('content');
+
+    if (section === 'Performance Standard') {
+      content.innerHTML =
+      `<h3>Performance Standard</h3>
+      <p>The learners shall independently and safely execute complete service workflows: conducting systematic simple diagnostics to accurately locate the root cause of identified problems, applying proper simple troubleshooting procedures following manufacturer guidelines and occupational health and safety standards, documenting the full repair process, and preparing complete, well calculated service cost estimates for the industrial arts services they have performed..</p>`;
+    }
+    else if (section === 'Content Standard') {
+      content.innerHTML =
+      `<h2>Content Standard</h2>
+      <p>The learners shall demonstrate a comprehensive understanding of the core concepts, scientific principles, systematic procedures, and underlying theories required to conduct reliable simple diagnostics and methodical simple troubleshooting across all industrial arts service areas. This understanding also includes recognizing occupational hazards, interpreting visual and functional symptoms of damage, selecting appropriate testing tools, distinguishing between repairable defects and permanent failures, and computing accurate service costs for completed repair work..</p>`;
+    }
+    else if (section === 'Learning competency') {
+      content.innerHTML =
+      `<h2>Learning Competency</h2>
+      <p>1.Discuss the principles, processes, tool requirements, safety protocols, and common error indicators of simple diagnostics within the different fields of industrial arts services.</p>
+<p>2.Plan, demonstrate, and evaluate proper simple troubleshooting procedures to resolve verified defects while strictly observing all OHS rules and proper waste disposal of broken parts and hazardous materials.</p>
+<p>3.Explain, compute, and justify accurate service costs by carefully calculating replacement material expenses and fair manpower labor costing for industrial arts repair projects..</p>`;
+    }
+    else if (section === 'References') {
+      content.innerHTML =
+      `<h2>Reference</h2>
+    <p>1. Department of Education (DepEd). MATATAG Curriculum Guide for EPP TLE (Grades 4 10)</p>
+    <p>2. Department of Education (DepEd). K 12 TLE Industrial Arts Learning Activity Sheets and Teachers Notes on Simple Diagnostics and Troubleshooting for Construction, Electrical Electronics, Automotive and Small Engine Services (LRMDS Portal)</p>
+    <p>3. Technical Education and Skills Development Authority (TESDA). Training Regulations for Electrical Installation and Maintenance, Domestic Refrigeration and Air Conditioning Servicing, and Automotive Servicing including OHS and basic troubleshooting procedures</p>
+    <p>4. DepEd Division of Binan City. Lesson Exemplars and Learning Activity Sheets for Grade 8 TLE Industrial Arts Quarter4, Lesson7 and Lesson8 on diagnostics and systematic troubleshooting process</p>
+    <p>5. Manufacturers Service Manuals, Users Manuals and Maintenance Manuals for construction tools, electrical devices, refrigeration units and small engine equipment for correct repair specifications and safety guidelines</p>`;
+    }
+  }
+</script>
+<style>
+body{background-color:brown;}
+</body>
+</html>
+
